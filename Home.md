@@ -7,7 +7,7 @@ Information that is stored, transmitted, and processed within a networked system
 
 **Network security** refers to safeguarding networks and the services they provide against illegal alteration, destruction, or disclosure as well as ensuring that the network carries out its essential tasks correctly and without causing any negative side effects.
 
-**Cybersecurity ** includes network security as well as information security with regard to electronic information. Physical information, like that stored on paper, is likewise an issue of information security. Yet, the phrases information security and cybersecurity are frequently used in the same context.
+**Cybersecurity** includes network security as well as information security with regard to electronic information. Physical information, like that stored on paper, is likewise an issue of information security. Yet, the phrases information security and cybersecurity are frequently used in the same context.
 
 
 
